@@ -1,0 +1,19 @@
+# Instalar con: pip install -r requirements.txt
+
+# Datos y modelo (notebook y consola)
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+joblib==1.6.0
+pymongo==4.20.2
+
+# Consola DSS (dss_riesgo_g2.py)
+streamlit==1.68.0
+plotly==7.2.0
+
+# Gráficos del notebook
+matplotlib
+seaborn
+
+# Ejecutar el notebook en VS Code / Jupyter
+ipykernel
